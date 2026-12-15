@@ -91,21 +91,6 @@ export const contentCreationCases = [
     ]
   },
   {
-    id: 'ramiro-podesta',
-    clientName: 'Ramiro Podestá',
-    description:
-      'Creación de contenido audiovisual para bailarín profesional de tango, capturando la esencia y expresión artística de sus presentaciones.',
-    clientType: 'Bailarín de tango',
-    instagramHandle: '@ramiropodesta',
-    instagramPosts: [
-      'https://www.instagram.com/reel/DLOS9S4Ohu8/',
-      'https://www.instagram.com/reel/DK-ivw3J3rW/',
-      'https://www.instagram.com/reel/DO2bGcuDGuj/',
-      'https://www.instagram.com/reel/DO2mWujjQWJ/',
-      'https://www.instagram.com/reel/DN03qNtXKsb/'
-    ]
-  },
-  {
     id: 'ignacio-crevecoeur',
     clientName: 'Ignacio Crevecoeur',
     description: '',
@@ -126,17 +111,6 @@ export const contentCreationCases = [
     instagramHandle: '@marea.agenciaar',
     instagramPosts: ['https://www.instagram.com/reel/DJ5ZDfFonEr/']
   },
-  {
-    id: 'federico-suarez',
-    clientName: 'Federico Suarez',
-    description: '',
-    clientType: 'Artista y productor de eventos',
-    instagramHandle: '@fe.delmar',
-    instagramPosts: [
-      'https://www.instagram.com/reel/DPB5VuAjfSZ/',
-      'https://www.instagram.com/reel/DL5tFWmSkd4/'
-    ]
-  }
 ]
 
 export const consultingCases = [
@@ -151,12 +125,6 @@ export const consultingCases = [
     result: 'Acompañamiento en la concreción de obra de teatro "Madonna"',
     testimonial:
       'Orientación en redes, coherencia de imagen para la publicidad y creación de contenido.'
-  },
-  {
-    client: 'Ramiro Podesta',
-    result: 'Tengo más consultas y me siento competitivo entre pares',
-    testimonial:
-      'Melanie es la persona que más me ayudó en mi imagen en el mundo digital.'
   },
   {
     client: 'Lorena Díez',
